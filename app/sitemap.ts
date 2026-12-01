@@ -89,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-ahorro-factura-luz`,
-      lastModified: new Date("2026-11-20"),
+      lastModified: new Date("2026-12-01"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
