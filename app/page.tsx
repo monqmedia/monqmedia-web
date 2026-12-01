@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   description:
     "Captación de clientes y leads cualificados para instaladores de placas solares y empresas fotovoltaicas en toda España. Llenamos la agenda de visitas técnicas. Garantía de resultados.",
   openGraph: {
+    images: ["/opengraph-image.png"],
     title: "Monq Media | Leads y clientes para instaladores de placas solares y fotovoltaica",
     description:
       "Captación de clientes y leads cualificados para instaladores de placas solares y empresas fotovoltaicas en toda España. Llenamos la agenda de visitas técnicas. Garantía de resultados.",
@@ -153,7 +154,7 @@ const organizationSchema = {
   name: "Monq Media",
   legalName: "Monq Media Labs S.L.",
   url: "https://www.monqmedia.com",
-  logo: "https://www.monqmedia.com/monq-icon-black.png",
+  logo: "https://www.monqmedia.com/monq-media-logo.png",
   email: "info@monqmedia.com",
   telephone: "+34613062192",
   areaServed: { "@type": "Country", name: "España" },

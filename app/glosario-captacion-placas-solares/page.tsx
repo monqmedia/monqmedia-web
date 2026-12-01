@@ -123,6 +123,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: URL },
   openGraph: {
+    images: ["/opengraph-image.png"],
     title: `${TITLE} | Monq Media`,
     description: DESCRIPTION,
     url: URL,

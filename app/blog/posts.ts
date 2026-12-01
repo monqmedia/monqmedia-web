@@ -251,6 +251,7 @@ export function postMetadata(post: Post): Metadata {
     description: post.description,
     alternates: { canonical: url },
     openGraph: {
+      images: ["/opengraph-image.png"],
       title: `${post.title} | Monq Media`,
       description: post.description,
       url,

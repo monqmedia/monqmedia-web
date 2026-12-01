@@ -65,7 +65,7 @@ export function articleJsonLd(o: {
       "@type": "Organization",
       name: "Monq Media",
       url: SITE,
-      logo: { "@type": "ImageObject", url: `${SITE}/monq-icon-black.png` },
+      logo: { "@type": "ImageObject", url: `${SITE}/monq-media-logo.png` },
     },
   };
 }

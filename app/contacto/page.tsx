@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   description:
     "¿Quieres captar más clientes para tu empresa de paneles solares o autoconsumo? Contacta con Monq Media y evaluamos tu caso sin compromiso.",
   openGraph: {
+    images: ["/opengraph-image.png"],
     title: "Contacto: Solicita leads para tu empresa solar | Monq Media",
     description:
       "¿Quieres captar más clientes para tu empresa de paneles solares o autoconsumo? Contacta con Monq Media y evaluamos tu caso sin compromiso.",
