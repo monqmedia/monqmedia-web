@@ -53,6 +53,14 @@ const faqs: Faq[] = [
     q: "¿Cómo evitáis que los leads se enfríen?",
     a: "Con un sistema de inteligencia artificial que contacta a cada lead al momento, también fuera de horario, le pide la factura y agenda la llamada con tu asesor.",
   },
+  {
+    q: "¿Los leads son exclusivos?",
+    a: "Sí. Las campañas van con tu marca y cada lead es solo para tu empresa: no se revende a otras comercializadoras ni comparadores.",
+  },
+  {
+    q: "¿Qué mensaje funciona para captar clientes de ahorro en la luz?",
+    a: "Un mensaje concreto y verificable: revisamos tu factura gratis y te decimos cuánto puedes ahorrar. Funciona mejor que prometer porcentajes genéricos, porque el cliente comparte su factura para comprobarlo.",
+  },
 ];
 
 const jsonLd = [
@@ -77,8 +85,8 @@ export default function LeadsAhorroFacturaLuzPage() {
       crumb="Leads de ahorro en la factura de luz"
       eyebrow="Tarifas y asesoría energética"
       title={TITLE}
-      updated="2026-11-20"
-      updatedLabel="20 de noviembre de 2026"
+      updated="2026-12-01"
+      updatedLabel="1 de diciembre de 2026"
       summary={
         <>
           Monq Media capta{" "}
@@ -111,6 +119,17 @@ export default function LeadsAhorroFacturaLuzPage() {
           ["Gasto mensual o factura", "Estimar el ahorro y priorizar"],
           ["Potencia contratada y comercializadora actual", "Preparar la comparativa"],
           ["¿Tiene o le interesan placas solares?", "Abrir una venta de autoconsumo"],
+        ]}
+      />
+
+      <h2 className={h2}>Hogares, pymes y grandes consumidores</h2>
+      <Table
+        head={["", "Hogares", "Pymes y grandes consumos"]}
+        rows={[
+          ["Qué buscan", "Pagar menos cada mes", "Reducir costes y ajustar potencia y tarifa"],
+          ["Quién decide", "El titular del contrato", "Gerente, financiero o responsable de compras"],
+          ["Qué se agenda", "Llamada con el asesor", "Reunión o estudio energético"],
+          ["Siguiente venta", "Placas solares o aerotermia", "Autoconsumo o renting fotovoltaico"],
         ]}
       />
 
@@ -154,7 +173,11 @@ export default function LeadsAhorroFacturaLuzPage() {
         <Link href="/leads-aerotermia" className={a}>
           aerotermia
         </Link>
-        .
+        . Si tu cliente es una empresa que no quiere invertir, el{" "}
+        <Link href="/leads-renting-fotovoltaico" className={a}>
+          renting fotovoltaico
+        </Link>{" "}
+        es la continuación natural.
       </p>
 
       <RelatedPosts
