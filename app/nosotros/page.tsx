@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   description:
     "Conoce el equipo de Monq Media, especialistas en generación de leads para el sector de energías renovables y autoconsumo solar en España.",
   openGraph: {
+    images: ["/opengraph-image.png"],
     title: "Sobre nosotros: Expertos en marketing solar en España | Monq Media",
     description:
       "Conoce el equipo de Monq Media, especialistas en generación de leads para el sector de energías renovables y autoconsumo solar en España.",

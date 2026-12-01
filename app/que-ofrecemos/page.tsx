@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   description:
     "Descubre cómo Monq Media genera leads exclusivos y cualificados para instaladores de paneles solares y autoconsumo en España. Un sistema probado, medible y rentable.",
   openGraph: {
+    images: ["/opengraph-image.png"],
     title: "Qué ofrecemos: Generación de leads para paneles solares | Monq Media",
     description:
       "Descubre cómo Monq Media genera leads exclusivos y cualificados para instaladores de paneles solares y autoconsumo en España. Un sistema probado, medible y rentable.",

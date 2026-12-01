@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   description:
     "Lee los testimonios de instaladores de paneles solares que confían en Monq Media para crecer con leads de calidad. Resultados reales, clientes reales.",
   openGraph: {
+    images: ["/opengraph-image.png"],
     title: "Opiniones: Casos de éxito en leads para paneles solares | Monq Media",
     description:
       "Lee los testimonios de instaladores de paneles solares que confían en Monq Media para crecer con leads de calidad. Resultados reales, clientes reales.",
