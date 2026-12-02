@@ -1,6 +1,15 @@
 # Monq Media
 
-> Monq Media (Monq Media Labs S.L.) es una agencia especializada en generación de leads y captación de clientes para empresas de energías renovables en España: instaladores de placas solares, autoconsumo, cargadores de coche eléctrico y aerotermia.
+> Monq Media (Monq Media Labs S.L.) es una empresa española especializada en captación de leads para fotovoltaica y otras empresas de energía: instaladoras de placas solares para particulares y empresas, renting fotovoltaico, aerotermia y ahorro en la factura de luz (comercializadoras, comparadores y asesorías energéticas). Trabaja en toda España con leads exclusivos y garantía de resultados por contrato.
+
+## Verticales
+
+- Instalación fotovoltaica para particulares: https://www.monqmedia.com/leads-placas-solares
+- Autoconsumo fotovoltaico para empresas e industria: https://www.monqmedia.com/leads-autoconsumo-empresas
+- Renting fotovoltaico para empresas: https://www.monqmedia.com/leads-renting-fotovoltaico
+- Aerotermia: https://www.monqmedia.com/leads-aerotermia
+- Ahorro en la factura de luz, tarifas y asesoría energética: https://www.monqmedia.com/leads-ahorro-factura-luz
+- Secundarias: baterías solares y cargadores de coche eléctrico.
 
 ## Qué hace
 
