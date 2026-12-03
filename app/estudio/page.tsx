@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import FormSection from "./FormSection";
-import CaseVideo from "./CaseVideo";
+import { CaseCard, ReviewCard } from "@/app/components/casos/CaseCard";
+import { REVIEWS, VIDEO_CASES, VIRA_CASE } from "@/app/components/casos/data";
 import MetaPixel from "./MetaPixel";
 
 
@@ -13,49 +14,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-type Case = { company: string; person: string; src: string; cover: string; stat: string; statRest: string; quote: string };
-
-const CASES: Case[] = [
-  {
-    company: "Vira Energy",
-    person: "Toni, de Vira Energy",
-    src: "/videos/vira.mp4",
-    cover: "/vira-video-v5.webp",
-    stat: "40%",
-    statRest: "de sus instalaciones vienen de Monq Media",
-    quote: "Han sabido entender nuestro negocio y adaptar la estrategia de captación a nuestras necesidades. Nos ha permitido seguir creciendo y mejorar año tras año los resultados.",
-  },
-  {
-    company: "Vadesol Insular",
-    person: "Sergio, CEO de Vadesolinsular.es",
-    src: "/videos/vadesol.mp4",
-    cover: "/cover-natural-vadesol.webp",
-    stat: "+60%",
-    statRest: "en instalaciones",
-    quote:
-      "Antes tenía mucha incertidumbre porque me llegaban pocos clientes. Ahora sé que todos los meses voy a tener bastantes clientes potenciales y he crecido en las instalaciones un 60%.",
-  },
-  {
-    company: "Solar Clic",
-    person: "Antonio, CEO de Solarclic.es",
-    src: "/videos/solarclic.mp4",
-    cover: "/cover-natural-solarclic.webp",
-    stat: "10-12",
-    statRest: "instalaciones al mes",
-    quote:
-      "Hemos pasado de 6-8 instalaciones mensuales a una media de 10-12 de manera constante. Recomendamos sus servicios.",
-  },
-  {
-    company: "Subvenziona",
-    person: "Noel, CEO de Subvenziona.es",
-    src: "/videos/subvenziona.mp4",
-    cover: "/cover-natural-subvenziona.webp",
-    stat: "Más leads",
-    statRest: "gastando mucho menos",
-    quote:
-      "Antes hacíamos nuestras propias campañas y no teníamos los resultados esperados. Ahora gastamos muchísimo menos y obtenemos muchos más leads, que luego convertimos en clientes finales.",
-  },
-];
+const CASES = [VIRA_CASE, ...VIDEO_CASES];
 
 function CtaButton({ className = "" }: { className?: string }) {
   return (
@@ -115,40 +74,9 @@ export default function EstudioPage() {
 
             <aside className="lg:pt-2 flex flex-col">
               <div className="text-[12px] font-bold tracking-[0.16em] uppercase text-[#8a8f99] mb-3 text-center lg:text-left">Casos de éxito</div>
-              <div className="relative overflow-hidden rounded-[22px] mb-4 bg-[#14161b] p-6 sm:p-7 text-white">
-                <div className="absolute -top-16 -right-16 w-48 h-48 rounded-full pointer-events-none" style={{ background: "radial-gradient(circle, rgba(67,126,239,.35), transparent 70%)" }} />
-                <div className="relative">
-                  <div className="text-[44px] font-extrabold tracking-[-0.04em] leading-none text-[#437EEF]">x3</div>
-                  <div className="mt-1 text-[13px] font-semibold text-[#CFE0FF]">instalaciones · +30.000 € de beneficio neto al mes</div>
-                  <p className="mt-5 text-[16.5px] sm:text-[17px] leading-relaxed font-medium text-[#e7e9ef]">
-                    Eco Max Energía ha triplicado sus instalaciones trabajando con Monq Media, sumando más de 30.000 € de beneficio neto cada mes.
-                  </p>
-                  <div className="mt-5 flex items-center gap-3 border-t border-white/10 pt-4">
-                    <span className="flex-none grid place-items-center w-10 h-10 rounded-full bg-[#437EEF] text-[14px] font-extrabold">EM</span>
-                    <div>
-                      <div className="text-[13.5px] font-extrabold tracking-[0.04em] uppercase">Eco Max Energía</div>
-                      <div className="text-[12.5px] text-[#9aa0aa]">Instaladora de placas solares</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="relative overflow-hidden rounded-[22px] bg-[#14161b] p-6 sm:p-7 text-white">
-                <div className="absolute -top-16 -right-16 w-48 h-48 rounded-full pointer-events-none" style={{ background: "radial-gradient(circle, rgba(67,126,239,.35), transparent 70%)" }} />
-                <div className="relative">
-                  <div className="text-[44px] font-extrabold tracking-[-0.04em] leading-none text-[#437EEF]">+28%</div>
-                  <div className="mt-1 text-[13px] font-semibold text-[#CFE0FF]">de aumento en sus ventas</div>
-                  <p className="mt-5 text-[16.5px] sm:text-[17px] leading-relaxed font-medium text-[#e7e9ef]">
-                    &ldquo;Desde que trabajamos con Monq Media hemos aumentado nuestras ventas en un 28%. Destacamos su trato cercano, resolutivo y proactivo: su implicación marca realmente la diferencia.&rdquo;
-                  </p>
-                  <div className="mt-5 flex items-center gap-3 border-t border-white/10 pt-4">
-                    <span className="flex-none grid place-items-center w-10 h-10 rounded-full bg-[#437EEF] text-[14px] font-extrabold">DB</span>
-                    <div>
-                      <div className="text-[13.5px] font-extrabold tracking-[0.04em] uppercase">Daniel Ballester</div>
-                      <div className="text-[12.5px] text-[#9aa0aa]">CEO de Hegosun.com y Pulsosolar.es</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              {REVIEWS.map((r, i) => (
+                <ReviewCard key={r.name} r={r} className={i < REVIEWS.length - 1 ? "mb-4" : ""} />
+              ))}
             </aside>
           </div>
         </section>
@@ -166,19 +94,7 @@ export default function EstudioPage() {
           <div className="max-w-[720px] mx-auto mt-10 flex flex-col gap-12 sm:gap-14">
             {CASES.map((c) => (
               <div key={c.company} className="flex flex-col items-center">
-                <article className="w-full rounded-[26px] border border-[#ececf0] bg-white p-4 sm:p-7 shadow-[0_24px_60px_-40px_rgba(20,22,27,.4)]">
-                  <div className="text-center mb-4 sm:mb-6">
-                    <h3 className="text-[15px] sm:text-[16px] font-extrabold tracking-[0.12em] uppercase text-[#14161b]">{c.company}</h3>
-                    <div className="text-[13px] text-[#8a8f99] mt-0.5">{c.person}</div>
-                  </div>
-                  <CaseVideo src={c.src} cover={c.cover} title={`${c.company}: testimonio`} />
-                  <div className="mt-6 text-center px-1 sm:px-6">
-                    <div className="text-[23px] sm:text-[30px] leading-[1.1] tracking-[-0.03em] font-extrabold uppercase text-[#14161b]">
-                      <span className="text-[#437EEF]">{c.stat}</span> {c.statRest}
-                    </div>
-                    <p className="mt-3 text-[17px] sm:text-[18.5px] leading-relaxed font-medium text-[#52575f]">&ldquo;{c.quote}&rdquo;</p>
-                  </div>
-                </article>
+                <CaseCard c={c} />
                 <CtaButton className="mt-7 w-full sm:w-auto" />
               </div>
             ))}
