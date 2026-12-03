@@ -18,6 +18,15 @@ export type Post = {
 // Más recientes primero.
 export const posts: Post[] = [
   {
+    slug: "como-vender-aerotermia",
+    seoTitle: "Cómo vender aerotermia: argumentos y objeciones",
+    title: "Cómo vender aerotermia: argumentos, objeciones y seguimiento",
+    description:
+      "Guía comercial para empresas de aerotermia: a qué clientes dirigirse, qué argumentos cierran la venta, cómo responder las objeciones y cómo hacer seguimiento del presupuesto.",
+    date: "2026-12-03",
+    dateLabel: "3 de diciembre de 2026",
+  },
+  {
     slug: "como-captar-clientes-comercializadora-de-luz",
     seoTitle: "Cómo captar clientes para una comercializadora de luz",
     title: "Cómo captar clientes para una comercializadora de luz o asesoría energética",

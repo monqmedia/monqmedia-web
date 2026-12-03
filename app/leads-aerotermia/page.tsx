@@ -155,8 +155,8 @@ export default function LeadsAerotermiaPage() {
         </li>
         <li className={li}>
           <strong>Seguimiento del presupuesto</strong> hasta la firma. Ver{" "}
-          <Link href="/blog/seguimiento-de-presupuestos-de-placas-solares" className={a}>
-            cómo hacer seguimiento de presupuestos
+          <Link href="/blog/como-vender-aerotermia" className={a}>
+            cómo vender aerotermia
           </Link>
           .
         </li>
@@ -214,6 +214,7 @@ export default function LeadsAerotermiaPage() {
       <RelatedPosts
         title="Guías para instaladores de aerotermia"
         slugs={[
+          "como-vender-aerotermia",
           "vender-aerotermia-y-cargadores-a-clientes-de-placas-solares",
           "como-generar-leads-para-instaladores",
           "como-cualificar-un-lead-de-placas-solares",
