@@ -84,7 +84,7 @@ export default function EntrevistaPage() {
         </section>
 
         {/* ===== CONTEXTO: VIRA ENERGY ===== */}
-        <section className="px-4 sm:px-8 py-12 sm:py-16 bg-[#fbfbfc] border-t border-[#f0f0f2]">
+        <section className="px-4 sm:px-8 pt-12 sm:pt-16 pb-6 sm:pb-8 bg-[#fbfbfc] border-t border-[#f0f0f2]">
           <div className="max-w-[1000px] mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-8 md:gap-14 items-start">
               <div>
@@ -105,11 +105,11 @@ export default function EntrevistaPage() {
               </div>
             </div>
           </div>
-          <ScrollCue href="#clientes" label="Ver qué dicen nuestros clientes" className="mt-10 sm:mt-12" />
+          <ScrollCue href="#clientes" label="Ver qué dicen nuestros clientes" className="mt-6 sm:mt-8" />
         </section>
 
         {/* ===== QUÉ DICEN NUESTROS CLIENTES ===== */}
-        <section id="clientes" className="px-4 sm:px-8 py-12 sm:py-16 border-t border-[#f0f0f2] scroll-mt-2">
+        <section id="clientes" className="px-4 sm:px-8 pt-6 sm:pt-8 pb-12 sm:pb-16 bg-[#fbfbfc] scroll-mt-2">
           <div className="max-w-[720px] mx-auto text-center">
             <h2 className="text-[13px] sm:text-[14px] font-bold tracking-[0.16em] uppercase text-[#437EEF]">Qué dicen nuestros clientes</h2>
             <p className="mt-3 text-[28px] sm:text-[38px] leading-[1.08] tracking-[-0.03em] font-extrabold text-[#14161b]">
