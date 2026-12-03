@@ -27,3 +27,17 @@ body {
     opacity: 0;
   }
 }
+
+/* Flechas "sigue bajando": cada chevron pasa de gris a negro en cascada */
+@keyframes chevron-step {
+  0%,
+  55%,
+  100% {
+    color: #c9cdd4;
+    transform: translateY(0);
+  }
+  18% {
+    color: #14161b;
+    transform: translateY(3px);
+  }
+}

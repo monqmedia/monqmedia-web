@@ -4,6 +4,7 @@ import CaseVideo from "@/app/components/casos/CaseVideo";
 import { CaseCard, ReviewCard } from "@/app/components/casos/CaseCard";
 import { REVIEWS, VIDEO_CASES, VIRA_CASE } from "@/app/components/casos/data";
 import MetaPixel from "@/app/estudio/MetaPixel";
+import ScrollCue from "@/app/components/ScrollCue";
 
 export const metadata: Metadata = {
   title: "Entrevista a Vira Energy: el 40% de sus instalaciones vienen de Monq Media",
@@ -64,7 +65,9 @@ export default function EntrevistaPage() {
               </div>
             </div>
 
-            <div className="relative mt-10 sm:mt-14">
+            <ScrollCue href="#resultados" label="Ver resultados de Vira Energy" className="mt-7 sm:mt-10" />
+
+            <div id="resultados" className="relative mt-4 sm:mt-6 scroll-mt-6">
               <h2 className="text-center text-[22px] sm:text-[28px] font-extrabold tracking-[-0.02em] text-[#14161b] mb-7 sm:mb-8 text-balance">
                 Lo que logramos y sostenemos para <span className="text-[#437EEF]">Vira Energy</span>
               </h2>
@@ -102,10 +105,11 @@ export default function EntrevistaPage() {
               </div>
             </div>
           </div>
+          <ScrollCue href="#clientes" label="Ver qué dicen nuestros clientes" className="mt-10 sm:mt-12" />
         </section>
 
         {/* ===== QUÉ DICEN NUESTROS CLIENTES ===== */}
-        <section className="px-4 sm:px-8 py-12 sm:py-16 border-t border-[#f0f0f2]">
+        <section id="clientes" className="px-4 sm:px-8 py-12 sm:py-16 border-t border-[#f0f0f2] scroll-mt-2">
           <div className="max-w-[720px] mx-auto text-center">
             <h2 className="text-[13px] sm:text-[14px] font-bold tracking-[0.16em] uppercase text-[#437EEF]">Qué dicen nuestros clientes</h2>
             <p className="mt-3 text-[28px] sm:text-[38px] leading-[1.08] tracking-[-0.03em] font-extrabold text-[#14161b]">
