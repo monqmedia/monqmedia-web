@@ -59,6 +59,10 @@ const faqs: Faq[] = [
     a: "El formulario instantáneo da más volumen pero más curiosos; una página propia con preguntas de cualificación da menos leads y de más calidad. Lo ideal es probar ambos y medir el coste por visita técnica.",
   },
   {
+    q: "¿Hacéis publicidad para aerotermia, renting solar o ahorro en la factura de luz?",
+    a: "Sí. Además de placas solares para viviendas y empresas, hacemos campañas para renting fotovoltaico, aerotermia y ahorro en la factura de luz, cada una con su mensaje, su formulario de cualificación y su propia medición.",
+  },
+  {
     q: "¿Ofrecéis garantía?",
     a: "Sí, trabajamos con garantía de resultados por contrato. De media, nuestros clientes suman entre 7 y 10 instalaciones extra al mes en los primeros 60 días.",
   },
@@ -86,8 +90,8 @@ export default function PublicidadPlacasSolaresPage() {
       crumb="Publicidad para placas solares"
       eyebrow="Publicidad y anuncios"
       title={TITLE}
-      updated="2026-11-09"
-      updatedLabel="9 de noviembre de 2026"
+      updated="2026-12-04"
+      updatedLabel="4 de diciembre de 2026"
       summary={
         <>
           la publicidad para empresas de placas solares funciona cuando{" "}
@@ -109,6 +113,23 @@ export default function PublicidadPlacasSolaresPage() {
           ["Ambos combinados", "Flujo estable de clientes potenciales todo el año", "Medir qué canal trae instalaciones, no solo contactos"],
         ]}
       />
+
+      <h2 className={h2}>Google Ads para placas solares: qué búsquedas traen clientes</h2>
+      <Table
+        head={["Tipo de búsqueda", "Ejemplo", "Qué hacer"]}
+        rows={[
+          ["Intención de instalar en tu zona", "«instalación placas solares + ciudad»", "Priorizar: es quien está pidiendo presupuesto"],
+          ["Empresas que buscan autoconsumo", "«placas solares para naves industriales»", "Campaña propia, con formulario para empresas"],
+          ["Información general", "«cómo funcionan las placas solares»", "Pujar poco o excluir: rara vez piden visita"],
+          ["Ayudas y subvenciones", "«subvención placas solares»", "Solo con mensaje claro y filtro en el formulario"],
+          ["Empleo, averías o marcas ajenas", "«trabajo instalador solar»", "Excluir con palabras negativas"],
+        ]}
+      />
+      <p className={p}>
+        En Google, el presupuesto se pierde más en búsquedas que no venden que
+        en pujas altas. Revisar los términos de búsqueda cada semana y añadir
+        negativas es tan importante como el anuncio.
+      </p>
 
       <h2 className={h2}>Qué incluye nuestra publicidad para empresas fotovoltaicas</h2>
       <ul className="list-disc pl-6 space-y-3 mb-4">
@@ -166,6 +187,41 @@ export default function PublicidadPlacasSolaresPage() {
         <Link href="/blog/por-que-fallan-las-campanas-de-una-instaladora-solar" className={a}>
           por qué fallan las campañas de Facebook y Google de una instaladora
           solar
+        </Link>
+        .
+      </p>
+
+      <h2 className={h2}>Publicidad para autoconsumo, renting, aerotermia y ahorro en luz</h2>
+      <p className={p}>
+        Cada servicio necesita su propio mensaje y su propio filtro. Por eso
+        separamos las campañas:
+      </p>
+      <Table
+        head={["Servicio", "Mensaje principal", "Qué se agenda"]}
+        rows={[
+          ["Placas solares para viviendas", "Ahorro en la factura con una instalación de confianza", "Visita técnica"],
+          ["Autoconsumo para empresas", "Reducir el gasto eléctrico del negocio", "Reunión o estudio con el decisor"],
+          ["Renting fotovoltaico", "Placas solares sin inversión inicial", "Reunión con gerente o financiero"],
+          ["Aerotermia", "Calefacción, frío y agua caliente con un solo equipo", "Visita técnica"],
+          ["Ahorro en la factura de luz", "Pagar menos con una comparativa de su factura", "Llamada con el asesor"],
+        ]}
+      />
+      <p className={p}>
+        Más detalle en{" "}
+        <Link href="/leads-autoconsumo-empresas" className={a}>
+          leads de autoconsumo para empresas
+        </Link>
+        ,{" "}
+        <Link href="/leads-renting-fotovoltaico" className={a}>
+          leads de renting fotovoltaico
+        </Link>
+        ,{" "}
+        <Link href="/leads-aerotermia" className={a}>
+          leads de aerotermia
+        </Link>{" "}
+        y{" "}
+        <Link href="/leads-ahorro-factura-luz" className={a}>
+          leads de ahorro en factura de luz
         </Link>
         .
       </p>
