@@ -77,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/publicidad-placas-solares`,
-      lastModified: new Date("2026-11-20"),
+      lastModified: new Date("2026-12-04"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
