@@ -136,7 +136,11 @@ export default function Article() {
         ]}
       />
       <p className={p}>
-        Para la semana 3, lee{" "}
+        Para la semana 2, sigue la guía de{" "}
+        <Link href="/blog/como-generar-leads-para-instaladores" className={a}>
+          cómo generar leads para instaladores
+        </Link>
+        ; para la semana 3, lee{" "}
         <Link href="/blog/reactivar-leads-antiguos-placas-solares" className={a}>
           cómo reactivar leads antiguos
         </Link>
