@@ -106,7 +106,11 @@ export default function Article() {
         </li>
         <li className={li}>
           <strong>Canales:</strong> Google para quien ya busca, Meta para
-          generar demanda, y web y Perfil de Empresa para la confianza.
+          generar demanda, y web y Perfil de Empresa para la confianza. Ver{" "}
+          <Link href="/blog/como-generar-leads-para-instaladores" className={a}>
+            cómo generar leads para instaladores
+          </Link>
+          .
         </li>
         <li className={li}>
           <strong>Conversión y contacto:</strong> páginas y formularios que

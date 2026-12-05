@@ -36,6 +36,14 @@ const faqs: Faq[] = [
     q: "¿Qué hago para que los leads no se pierdan?",
     a: "Contactarlos en minutos, también fuera de horario, cualificarlos antes de enviar al técnico y hacer seguimiento de cada presupuesto. Un sistema de IA puede encargarse del primer contacto.",
   },
+  {
+    q: "¿Qué datos debe pedir el formulario para generar leads de calidad?",
+    a: "Tipo de vivienda o empresa, localidad, tejado o instalación actual, gasto aproximado en la factura y plazo para decidir. Son pocas preguntas, pero separan a quien quiere instalar de quien solo curiosea.",
+  },
+  {
+    q: "¿Sirve lo mismo para renting fotovoltaico o ahorro en la factura de luz?",
+    a: "El método es el mismo, pero cambian el mensaje y el filtro: en renting hay que llegar al decisor de la empresa y preguntar por consumo y cubierta; en ahorro en la factura, pedir la factura o el gasto mensual.",
+  },
 ];
 
 const jsonLd = [
@@ -44,6 +52,7 @@ const jsonLd = [
     description: post.description,
     url: URL,
     published: post.date,
+    modified: post.updated,
   }),
   faqJsonLd(faqs),
   breadcrumbJsonLd(post.title, URL, { name: "Blog", href: "/blog" }),
@@ -57,8 +66,8 @@ export default function Article() {
       parent={{ name: "Blog", href: "/blog" }}
       eyebrow="Blog · Captación"
       title={post.title}
-      updated={post.date}
-      updatedLabel={post.dateLabel}
+      updated={post.updated ?? post.date}
+      updatedLabel={post.updatedLabel ?? post.dateLabel}
       summary={
         <>
           para generar leads como instalador de placas solares, aerotermia o
@@ -102,6 +111,27 @@ export default function Article() {
           cliente, por canal y por zona.
         </li>
       </ol>
+
+      <h2 className={h2}>Leads propios, comprados o compartidos</h2>
+      <Table
+        head={["Tipo de lead", "Ventaja", "Inconveniente"]}
+        rows={[
+          ["Propio, con tu marca", "Exclusivo y el cliente ya te conoce", "Requiere campañas bien gestionadas"],
+          ["Comprado a una plataforma", "Llega rápido", "Suele venderse a varias empresas a la vez"],
+          ["Referido de un cliente", "La mejor calidad", "Volumen limitado e irregular"],
+        ]}
+      />
+      <p className={p}>
+        Más en{" "}
+        <Link href="/blog/leads-exclusivos-o-compartidos-placas-solares" className={a}>
+          leads exclusivos o compartidos
+        </Link>{" "}
+        y en{" "}
+        <Link href="/blog/como-cualificar-un-lead-de-placas-solares" className={a}>
+          cómo cualificar un lead
+        </Link>
+        .
+      </p>
 
       <h2 className={h2}>Canales para generar leads: qué aporta cada uno</h2>
       <Table
@@ -162,6 +192,22 @@ export default function Article() {
           placas. Ver{" "}
           <Link href="/leads-baterias-solares" className={a}>
             leads de baterías solares
+          </Link>
+          .
+        </li>
+        <li className={li}>
+          <strong>Renting fotovoltaico:</strong> venta a empresas sin
+          inversión inicial; hay que llegar al decisor. Ver{" "}
+          <Link href="/leads-renting-fotovoltaico" className={a}>
+            leads de renting fotovoltaico
+          </Link>
+          .
+        </li>
+        <li className={li}>
+          <strong>Ahorro en la factura de luz:</strong> para comercializadoras,
+          comparadores y asesorías; filtra pidiendo la factura. Ver{" "}
+          <Link href="/leads-ahorro-factura-luz" className={a}>
+            leads de ahorro en factura de luz
           </Link>
           .
         </li>

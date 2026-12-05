@@ -51,6 +51,8 @@ export const posts: Post[] = [
       "Cómo generar leads para empresas instaladoras de placas solares, aerotermia o cargadores: canales, formularios que filtran, contacto inmediato y cómo medir el coste por instalación.",
     date: "2026-11-11",
     dateLabel: "11 de noviembre de 2026",
+    updated: "2026-12-05",
+    updatedLabel: "5 de diciembre de 2026",
   },
   {
     slug: "reactivar-leads-antiguos-placas-solares",
