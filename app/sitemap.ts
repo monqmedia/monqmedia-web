@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-renting-fotovoltaico`,
-      lastModified: new Date("2026-11-20"),
+      lastModified: new Date("2026-12-06"),
       changeFrequency: "monthly",
       priority: 0.8,
     },

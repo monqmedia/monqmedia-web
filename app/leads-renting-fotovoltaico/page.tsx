@@ -51,6 +51,14 @@ const faqs: Faq[] = [
     a: "Sí. Captamos tanto empresas que prefieren renting como las que compran la instalación. Lo vemos en nuestra página de autoconsumo para empresas.",
   },
   {
+    q: "¿Qué se agenda con cada empresa: reunión o estudio energético?",
+    a: "Lo que tu proceso comercial necesite: una reunión con el decisor, una visita a la nave o un estudio energético a partir de sus facturas. Lo definimos contigo antes de lanzar las campañas.",
+  },
+  {
+    q: "¿En qué zonas captáis empresas para renting?",
+    a: "En toda España. Las campañas se limitan a las provincias o zonas donde tu empresa puede instalar y dar servicio.",
+  },
+  {
     q: "¿Los leads son exclusivos?",
     a: "Sí. Las campañas van con tu marca y cada lead es solo para tu empresa, con garantía de resultados por contrato.",
   },
@@ -78,8 +86,8 @@ export default function LeadsRentingFotovoltaicoPage() {
       crumb="Leads de renting fotovoltaico"
       eyebrow="Renting fotovoltaico"
       title={TITLE}
-      updated="2026-11-20"
-      updatedLabel="20 de noviembre de 2026"
+      updated="2026-12-06"
+      updatedLabel="6 de diciembre de 2026"
       summary={
         <>
           Monq Media capta{" "}
@@ -139,6 +147,46 @@ export default function LeadsRentingFotovoltaicoPage() {
           agenda de tu equipo.
         </li>
       </ul>
+
+      <h2 className={h2}>Sectores con más interés en el renting solar</h2>
+      <Table
+        head={["Sector", "Por qué le encaja el renting"]}
+        rows={[
+          ["Industria y naves logísticas", "Gran cubierta y consumo diurno alto"],
+          ["Agricultura y regadío", "Bombeos y cámaras con consumo constante"],
+          ["Hoteles y alojamientos", "Climatización y agua caliente todo el año"],
+          ["Comercios y supermercados", "Frío y climatización en horario de apertura"],
+          ["Talleres y concesionarios", "Maquinaria y naves propias"],
+        ]}
+      />
+
+      <h2 className={h2}>Del anuncio a la reunión: cómo funciona</h2>
+      <ol className="list-decimal pl-6 space-y-3 mb-4">
+        <li className={li}>
+          <strong>Campaña:</strong> anuncios con tu marca para empresas de tus
+          zonas y sectores.
+        </li>
+        <li className={li}>
+          <strong>Formulario B2B:</strong> actividad, factura, cubierta, nave
+          propia o alquilada y quién decide.
+        </li>
+        <li className={li}>
+          <strong>Contacto en minutos:</strong> confirmamos los datos y el
+          interés por el renting.
+        </li>
+        <li className={li}>
+          <strong>Reunión en tu agenda:</strong> tu comercial habla con el
+          decisor de una empresa que encaja.
+        </li>
+      </ol>
+      <p className={p}>
+        Con este mismo enfoque B2B, Efistar suma entre 10 y 15 estudios extra
+        para empresas al mes en Andalucía. Más resultados en{" "}
+        <Link href="/casos-de-exito" className={a}>
+          casos de éxito
+        </Link>
+        .
+      </p>
 
       <h2 className={h2}>Renting, compra o PPA: una sola captación</h2>
       <p className={p}>
