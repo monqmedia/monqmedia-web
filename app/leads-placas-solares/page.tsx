@@ -4,6 +4,7 @@ import Header from "@/app/components/Header";
 import Footer from "@/app/components/Footer";
 import RelatedPosts from "@/app/blog/RelatedPosts";
 import Testimonials from "@/app/components/Testimonials";
+import ProofCta from "@/app/components/ProofCta";
 
 const URL = "https://www.monqmedia.com/leads-placas-solares";
 const TITLE = "Leads de placas solares exclusivos para instaladores";
@@ -516,6 +517,8 @@ export default function LeadsPlacasSolaresPage() {
             </Link>
             .
           </p>
+
+          <ProofCta />
 
           <h2 className={h2}>Leads de placas solares en toda España</h2>
           <p className={p}>

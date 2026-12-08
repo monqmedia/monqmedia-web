@@ -2,6 +2,7 @@ import Link from "next/link";
 import Header from "@/app/components/Header";
 import Footer from "@/app/components/Footer";
 import Testimonials from "@/app/components/Testimonials";
+import ProofCta from "@/app/components/ProofCta";
 
 export const SITE = "https://www.monqmedia.com";
 
@@ -188,24 +189,7 @@ export default function ContentPage({
 
           {children}
 
-          <div className="rounded-2xl border border-[#f0f0f2] bg-[#fafafb] px-6 py-6 my-10">
-            <p className="text-[18px] sm:text-[20px] font-extrabold text-[#14161b] mb-2">
-              «El 40 % de nuestras instalaciones vienen de Monq Media»
-            </p>
-            <p className="text-[15px] text-[#5b5f6b] mb-5">
-              Vira Energy, instaladora de placas solares en Cataluña, Comunidad
-              Valenciana y Madrid.{" "}
-              <Link href="/casos-de-exito/vira-energy" className={a}>
-                Ver el caso
-              </Link>
-            </p>
-            <Link
-              href="/estudio"
-              className="inline-flex items-center px-[22px] py-[12px] rounded-full bg-[#EB0A5C] text-white text-[15px] font-bold hover:bg-[#c40a4d] transition-colors"
-            >
-              Pide tu estudio gratuito
-            </Link>
-          </div>
+          <ProofCta />
 
           <h2 className={h2}>Preguntas frecuentes</h2>
           <div className="space-y-6 mb-12">
