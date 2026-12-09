@@ -157,7 +157,12 @@ export default function Article() {
           leads de ahorro en factura de luz
         </Link>{" "}
         para comercializadoras, comparadores y asesorías energéticas: con tu
-        marca, cualificados con su factura y contactados al momento. Si además
+        marca, cualificados con su factura y contactados al momento. Si tu
+        cliente es sobre todo la empresa, lee{" "}
+        <Link href="/blog/como-conseguir-clientes-asesoria-energetica" className={a}>
+          cómo conseguir clientes para una asesoría energética
+        </Link>
+        . Si además
         instalas, mira nuestros servicios de{" "}
         <Link href="/leads-placas-solares" className={a}>
           leads de placas solares

@@ -18,6 +18,15 @@ export type Post = {
 // Más recientes primero.
 export const posts: Post[] = [
   {
+    slug: "como-conseguir-clientes-asesoria-energetica",
+    seoTitle: "Cómo conseguir clientes para una asesoría energética",
+    title: "Cómo conseguir clientes para una asesoría energética: empresas que quieren pagar menos luz",
+    description:
+      "Guía para asesorías energéticas: a qué empresas dirigirse, cómo pasar de la factura a la propuesta, qué canales funcionan y cómo abrir la puerta al autoconsumo y al renting.",
+    date: "2026-12-09",
+    dateLabel: "9 de diciembre de 2026",
+  },
+  {
     slug: "como-vender-aerotermia",
     seoTitle: "Cómo vender aerotermia: argumentos y objeciones",
     title: "Cómo vender aerotermia: argumentos, objeciones y seguimiento",

@@ -38,7 +38,8 @@ Notas de datos (23/10/2026):
 | /leads-renting-fotovoltaico | leads renting fotovoltaico | renting placas solares empresas, leads renting solar, clientes renting fotovoltaico |
 | /blog/como-vender-renting-fotovoltaico-a-empresas | cómo vender renting fotovoltaico | vender placas solares en renting, renting solar empresas argumentos, objeciones renting fotovoltaico |
 | /leads-ahorro-factura-luz | leads ahorro factura luz | leads comparador de luz, leads asesoría energética, leads comercializadora eléctrica, mejorar tarifa de luz |
-| /blog/como-captar-clientes-comercializadora-de-luz | cómo captar clientes comercializadora de luz | conseguir clientes asesoría energética, captar clientes de luz y gas, clientes para comparador de tarifas |
+| /blog/como-captar-clientes-comercializadora-de-luz | cómo captar clientes comercializadora de luz | captar clientes de luz y gas, clientes para comparador de tarifas |
+| /blog/como-conseguir-clientes-asesoria-energetica | cómo conseguir clientes asesoría energética | clientes empresa asesoría energética, captar empresas ahorro factura luz |
 | /leads-aerotermia | leads de aerotermia | clientes aerotermia, captación aerotermia |
 | /blog/como-vender-aerotermia | cómo vender aerotermia | argumentos venta aerotermia, objeciones aerotermia, vender bombas de calor |
 | /leads-cargadores-coche-electrico | leads cargadores coche eléctrico | clientes puntos de recarga |
