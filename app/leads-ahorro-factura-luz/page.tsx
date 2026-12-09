@@ -185,7 +185,7 @@ export default function LeadsAhorroFacturaLuzPage() {
         title="Guías para empresas de energía"
         slugs={[
           "como-captar-clientes-comercializadora-de-luz",
-          "como-cualificar-un-lead-de-placas-solares",
+          "como-conseguir-clientes-asesoria-energetica",
           "por-que-se-enfrian-los-leads-de-placas-solares",
         ]}
       />
