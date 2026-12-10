@@ -41,6 +41,10 @@ const faqs: Faq[] = [
     a: "Sí, a medio plazo. Una web con páginas claras por servicio y zona, preguntas frecuentes y reseñas ayuda a captar clientes que buscan instalaciones fotovoltaicas. Es complementario a las campañas, que dan resultados más rápidos.",
   },
   {
+    q: "¿Cómo se hace marketing para renting fotovoltaico o aerotermia?",
+    a: "Con campañas separadas de las de placas solares para viviendas: el renting se dirige a decisores de empresa y se mide en reuniones; la aerotermia, a viviendas con calefacción de gas o gasóleo, y se mide en visitas técnicas y ventas.",
+  },
+  {
     q: "¿Qué hace Monq Media diferente?",
     a: "Nos especializamos en energías renovables y medimos el éxito en visitas e instalaciones. De media, nuestros clientes añaden entre 7 y 10 instalaciones extra al mes en los primeros 60 días, con garantía de resultados por contrato.",
   },
@@ -200,6 +204,42 @@ export default function Article() {
           .
         </li>
       </ol>
+
+      <h2 className={h2}>Marketing por servicio: placas, empresas, renting, aerotermia y luz</h2>
+      <p className={p}>
+        Muchas empresas fotovoltaicas venden varios servicios. Cada uno pide
+        su propio mensaje y su propio filtro, y conviene medirlos por
+        separado:
+      </p>
+      <Table
+        head={["Servicio", "Cliente y mensaje", "Qué medir"]}
+        rows={[
+          ["Placas solares para viviendas", "Familias que quieren pagar menos luz", "Coste por visita técnica y por instalación"],
+          ["Autoconsumo para empresas", "Gerentes con factura alta", "Coste por reunión con el decisor"],
+          ["Renting fotovoltaico", "Empresas que no quieren invertir", "Reuniones y contratos firmados"],
+          ["Aerotermia", "Viviendas con caldera de gas o gasóleo", "Coste por visita y por venta"],
+          ["Ahorro en la factura de luz", "Hogares y empresas que comparan tarifas", "Facturas recibidas y contratos"],
+        ]}
+      />
+      <p className={p}>
+        Lo explicamos en detalle en{" "}
+        <Link href="/leads-autoconsumo-empresas" className={a}>
+          autoconsumo para empresas
+        </Link>
+        ,{" "}
+        <Link href="/leads-renting-fotovoltaico" className={a}>
+          renting fotovoltaico
+        </Link>
+        ,{" "}
+        <Link href="/blog/como-vender-aerotermia" className={a}>
+          cómo vender aerotermia
+        </Link>{" "}
+        y{" "}
+        <Link href="/leads-ahorro-factura-luz" className={a}>
+          ahorro en la factura de luz
+        </Link>
+        .
+      </p>
 
       <h2 className={h2}>Cómo lo hacemos en Monq Media</h2>
       <p className={p}>
