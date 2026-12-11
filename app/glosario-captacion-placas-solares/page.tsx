@@ -80,8 +80,13 @@ const groups: { title: string; terms: Term[] }[] = [
       { term: "Aerotermia", def: "Sistema que extrae energía del aire exterior con una bomba de calor para dar calefacción, refrigeración y agua caliente con un solo equipo.", href: "/leads-aerotermia" },
       { term: "Lead de aerotermia", def: "Vivienda o negocio que pide información o presupuesto para instalar aerotermia, normalmente para sustituir una caldera de gas o gasóleo.", href: "/leads-aerotermia" },
       { term: "Comparativa de tarifas de luz", def: "Análisis de la factura de un cliente para proponerle una tarifa o comercializadora más barata según su consumo y su potencia contratada.", href: "/leads-ahorro-factura-luz" },
-      { term: "Asesoría energética", def: "Servicio que revisa la factura, la potencia contratada y los hábitos de consumo de un hogar o empresa para reducir su gasto en energía.", href: "/blog/como-captar-clientes-comercializadora-de-luz" },
+      { term: "Asesoría energética", def: "Servicio que revisa la factura, la potencia contratada y los hábitos de consumo de un hogar o empresa para reducir su gasto en energía.", href: "/blog/como-conseguir-clientes-asesoria-energetica" },
+      { term: "Lead de ahorro en factura de luz", def: "Hogar o empresa que pide revisar su factura o comparar tarifas porque quiere pagar menos luz. Está cualificado si comparte su factura o su gasto mensual.", href: "/leads-ahorro-factura-luz" },
       { term: "Potencia contratada", def: "Máxima potencia eléctrica que el cliente puede usar a la vez según su contrato. Ajustarla bien es una de las formas más directas de bajar la factura." },
+      { term: "Término de potencia", def: "Parte fija de la factura de luz: se paga por los kW contratados, se consuma o no, durante los días del periodo facturado." },
+      { term: "Término de energía", def: "Parte variable de la factura de luz: se paga por los kWh consumidos, con precios que pueden cambiar según el tramo horario." },
+      { term: "Excesos de potencia", def: "Penalización que aparece en algunas facturas, sobre todo de empresas, cuando la demanda supera la potencia contratada. Revisarlos es parte de una asesoría energética." },
+      { term: "Energía reactiva", def: "Energía que consumen motores y otros equipos sin convertirla en trabajo útil. En suministros de empresa, si supera ciertos límites, se cobra como recargo en la factura." },
     ],
   },
 ];
@@ -140,8 +145,8 @@ export default function GlosarioPage() {
       crumb="Glosario"
       eyebrow="Glosario"
       title={TITLE}
-      updated="2026-11-28"
-      updatedLabel="28 de noviembre de 2026"
+      updated="2026-12-11"
+      updatedLabel="11 de diciembre de 2026"
       summary={
         <>
           los términos clave para captar clientes de placas solares son{" "}

@@ -59,7 +59,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/glosario-captacion-placas-solares`,
-      lastModified: new Date("2026-11-28"),
+      lastModified: new Date("2026-12-11"),
       changeFrequency: "monthly",
       priority: 0.6,
     },
