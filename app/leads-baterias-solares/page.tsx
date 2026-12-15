@@ -84,6 +84,7 @@ export default function LeadsBateriasSolaresPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres vender más baterías este mes?"
     >
       <h2 className={h2}>Dos perfiles de cliente, dos oportunidades</h2>

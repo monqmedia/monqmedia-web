@@ -102,6 +102,7 @@ export default function PublicidadPlacasSolaresPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres anuncios que se conviertan en visitas técnicas?"
     >
       <h2 className={h2}>Google Ads o Facebook e Instagram: qué aporta cada uno</h2>

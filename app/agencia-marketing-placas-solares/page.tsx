@@ -105,6 +105,7 @@ export default function AgenciaMarketingPlacasSolaresPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Buscas una agencia que se mida en instalaciones?"
     >
       <h2 className={h2}>Marketing digital para empresas de energía solar: qué hacemos</h2>

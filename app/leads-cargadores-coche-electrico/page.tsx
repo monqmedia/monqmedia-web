@@ -92,6 +92,7 @@ export default function LeadsCargadoresPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres más instalaciones de cargadores cada mes?"
     >
       <h2 className={h2}>Una oportunidad que encaja con el autoconsumo</h2>

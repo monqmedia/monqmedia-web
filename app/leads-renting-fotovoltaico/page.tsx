@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import InlineCta from "@/app/components/InlineCta";
+import ProcessFlow from "@/app/components/landing/ProcessFlow";
+import ChatDemo from "@/app/components/landing/ChatDemo";
 import ContentPage, {
 
   SITE,
@@ -103,6 +105,7 @@ export default function LeadsRentingFotovoltaicoPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres más reuniones con empresas interesadas en renting?"
     >
       <h2 className={h2}>Por qué el renting fotovoltaico necesita otra captación</h2>
@@ -123,6 +126,19 @@ export default function LeadsRentingFotovoltaicoPage() {
           ["Cubierta o terreno disponible", "Confirmar que la instalación es viable"],
           ["Nave propia o alquilada", "Condiciona el contrato de renting"],
           ["Quién decide", "Reunirse con la persona correcta desde el principio"],
+        ]}
+      />
+
+      <ChatDemo
+        caption="La IA responde a la empresa al momento, confirma que encaja con el renting (consumo, cubierta y decisor) y agenda la reunión con tu comercial."
+        messages={[
+          { from: "ia", text: "Hola, Marta. Has pedido información sobre placas solares en renting. ¿A qué se dedica tu empresa?" },
+          { from: "cliente", text: "Tenemos un hotel de 40 habitaciones" },
+          { from: "ia", text: "¿Cuánto pagáis de luz al mes, aproximadamente? ¿El edificio es vuestro?" },
+          { from: "cliente", text: "Unos 3.000 € y sí, es nuestro" },
+          { from: "ia", text: "Encaja muy bien con el renting: sin inversión inicial. ¿Te va bien una llamada con nuestro asesor mañana a las 12:00?" },
+          { from: "cliente", text: "Sí, perfecto" },
+          { from: "ia", text: "¡Hecho! Reunión confirmada para mañana a las 12:00 ✅" },
         ]}
       />
 
@@ -163,24 +179,14 @@ export default function LeadsRentingFotovoltaicoPage() {
       />
 
       <h2 className={h2}>Del anuncio a la reunión: cómo funciona</h2>
-      <ol className="list-decimal pl-6 space-y-3 mb-4">
-        <li className={li}>
-          <strong>Campaña:</strong> anuncios con tu marca para empresas de tus
-          zonas y sectores.
-        </li>
-        <li className={li}>
-          <strong>Formulario B2B:</strong> actividad, factura, cubierta, nave
-          propia o alquilada y quién decide.
-        </li>
-        <li className={li}>
-          <strong>Contacto en minutos:</strong> confirmamos los datos y el
-          interés por el renting.
-        </li>
-        <li className={li}>
-          <strong>Reunión en tu agenda:</strong> tu comercial habla con el
-          decisor de una empresa que encaja.
-        </li>
-      </ol>
+      <ProcessFlow
+        steps={[
+          { title: "Campaña", text: "Anuncios con tu marca para empresas de tus zonas y sectores." },
+          { title: "Formulario B2B", text: "Actividad, factura, cubierta, nave propia o alquilada y quién decide." },
+          { title: "Contacto en minutos", text: "Confirmamos los datos y el interés por el renting." },
+          { title: "Reunión en tu agenda", text: "Tu comercial habla con el decisor de una empresa que encaja." },
+        ]}
+      />
       <p className={p}>
         Con este mismo enfoque B2B, Efistar suma entre 10 y 15 estudios extra
         para empresas al mes en Andalucía. Más resultados en{" "}

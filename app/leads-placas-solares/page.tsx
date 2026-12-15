@@ -5,12 +5,17 @@ import Footer from "@/app/components/Footer";
 import RelatedPosts from "@/app/blog/RelatedPosts";
 import Testimonials from "@/app/components/Testimonials";
 import ProofCta from "@/app/components/ProofCta";
+import LogoStrip from "@/app/components/landing/LogoStrip";
+import KeyStats from "@/app/components/landing/KeyStats";
+import ProcessFlow from "@/app/components/landing/ProcessFlow";
+import ChatDemo from "@/app/components/landing/ChatDemo";
+import VideoTestimonials from "@/app/components/landing/VideoTestimonials";
 
 const URL = "https://www.monqmedia.com/leads-placas-solares";
 const TITLE = "Leads de placas solares exclusivos para instaladores";
 const DESCRIPTION =
   "Leads de placas solares y energía solar exclusivos (no compartidos) para instaladores y empresas fotovoltaicas de toda España. Visitas técnicas agendadas, contacto inmediato con IA y garantía por contrato.";
-const UPDATED = "2026-11-24";
+const UPDATED = "2026-12-15";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -138,7 +143,7 @@ export default function LeadsPlacasSolaresPage() {
           </h1>
           <p className="text-[14px] text-[#9aa0aa] mb-10 pb-8 border-b border-[#f0f0f2]">
             Actualizado el{" "}
-            <time dateTime={UPDATED}>24 de noviembre de 2026</time> · Monq Media
+            <time dateTime={UPDATED}>15 de diciembre de 2026</time> · Monq Media
           </p>
 
           <div className="rounded-2xl bg-[#fdf2f6] border border-[#f4d4e1] px-6 py-5 mb-8">
@@ -164,6 +169,9 @@ export default function LeadsPlacasSolaresPage() {
               </Link>
             </p>
           </div>
+
+          <LogoStrip />
+          <KeyStats />
 
           <h2 className={h2}>Qué es un lead de placas solares</h2>
           <p className={p}>
@@ -442,29 +450,29 @@ export default function LeadsPlacasSolaresPage() {
             .
           </p>
 
+          <ChatDemo
+            caption="En cuanto el cliente deja sus datos, la IA le escribe, confirma que la vivienda encaja y deja la visita técnica en la agenda de tu equipo."
+            messages={[
+              { from: "ia", text: "¡Hola, Javier! Gracias por tu interés en las placas solares. ¿Es para una vivienda unifamiliar?" },
+              { from: "cliente", text: "Sí, un chalet en propiedad" },
+              { from: "ia", text: "¿Cuánto pagas de luz al mes, más o menos?" },
+              { from: "cliente", text: "Unos 150 € en invierno" },
+              { from: "ia", text: "Perfecto, tiene buen potencial de ahorro. ¿Te va bien que un técnico pase el viernes a las 16:00 para ver el tejado?" },
+              { from: "cliente", text: "Sí, el viernes me va bien" },
+              { from: "ia", text: "¡Hecho! Visita confirmada para el viernes a las 16:00 ✅" },
+            ]}
+          />
+
           <h2 className={h2}>Cómo trabajamos</h2>
-          <ol className="list-decimal pl-6 space-y-3 mb-4">
-            <li className={li}>
-              <strong>Análisis de tu empresa:</strong> asesoramiento gratuito y
-              sin compromiso para ver si podemos ayudarte.
-            </li>
-            <li className={li}>
-              <strong>Campañas personalizadas:</strong> diseñadas para tu zona y
-              tu negocio, respetando siempre tu marca.
-            </li>
-            <li className={li}>
-              <strong>Filtrado y contacto inmediato:</strong> solo pasan los
-              leads con intención real, y la IA los contacta al momento.
-            </li>
-            <li className={li}>
-              <strong>Agenda llena:</strong> tus técnicos reciben visitas con
-              clientes que quieren instalar.
-            </li>
-            <li className={li}>
-              <strong>Medición y largo plazo:</strong> sabemos qué funciona y
-              optimizamos para cumplir tus objetivos mes a mes.
-            </li>
-          </ol>
+          <ProcessFlow
+            steps={[
+              { title: "Análisis de tu empresa", text: "Asesoramiento gratuito y sin compromiso para ver si podemos ayudarte." },
+              { title: "Campañas personalizadas", text: "Diseñadas para tu zona y tu negocio, respetando siempre tu marca." },
+              { title: "Filtrado y contacto inmediato", text: "Solo pasan los leads con intención real, y la IA los contacta al momento." },
+              { title: "Agenda llena", text: "Tus técnicos reciben visitas con clientes que quieren instalar." },
+              { title: "Medición y largo plazo", text: "Sabemos qué funciona y optimizamos para cumplir tus objetivos mes a mes." },
+            ]}
+          />
 
           <h2 className={h2}>Casos de éxito en el sector solar</h2>
           <div className="overflow-x-auto mb-4">
@@ -517,6 +525,8 @@ export default function LeadsPlacasSolaresPage() {
             </Link>
             .
           </p>
+
+          <VideoTestimonials />
 
           <ProofCta />
 

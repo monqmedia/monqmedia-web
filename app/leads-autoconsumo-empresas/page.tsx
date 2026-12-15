@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProcessFlow from "@/app/components/landing/ProcessFlow";
+import ChatDemo from "@/app/components/landing/ChatDemo";
 import ContentPage, {
   SITE,
   Table,
@@ -90,8 +92,8 @@ export default function LeadsAutoconsumoEmpresasPage() {
       crumb="Leads de autoconsumo para empresas"
       eyebrow="Autoconsumo industrial y comercial"
       title={TITLE}
-      updated="2026-11-26"
-      updatedLabel="26 de noviembre de 2026"
+      updated="2026-12-15"
+      updatedLabel="15 de diciembre de 2026"
       summary={
         <>
           Monq Media capta empresas, comercios, naves e industrias interesadas
@@ -102,6 +104,7 @@ export default function LeadsAutoconsumoEmpresasPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres más estudios para empresas cada mes?"
     >
       <h2 className={h2}>Por qué el autoconsumo para empresas es diferente</h2>
@@ -144,6 +147,19 @@ export default function LeadsAutoconsumoEmpresasPage() {
         ]}
       />
 
+      <ChatDemo
+        caption="La IA contacta a la empresa en cuanto deja sus datos, confirma el consumo y quién decide, y agenda el estudio con tu equipo técnico."
+        messages={[
+          { from: "ia", text: "Hola, Jordi. Gracias por pedir el estudio de autoconsumo. ¿Cuánto paga tu empresa de luz al mes, aproximadamente?" },
+          { from: "cliente", text: "Unos 2.500 €, tenemos una nave con cámaras de frío" },
+          { from: "ia", text: "¿La nave es propia? ¿Y eres tú quien decide la inversión?" },
+          { from: "cliente", text: "Sí, propia. Lo decido yo con mi socio" },
+          { from: "ia", text: "Perfecto. ¿Os va bien una visita técnica el martes a las 10:00 para ver la cubierta?" },
+          { from: "cliente", text: "Sí, el martes nos va bien" },
+          { from: "ia", text: "¡Hecho! Estudio confirmado para el martes a las 10:00 ✅" },
+        ]}
+      />
+
       <h2 className={h2}>Sectores con más interés en el autoconsumo</h2>
       <ul className="list-disc pl-6 space-y-3 mb-4">
         <li className={li}>
@@ -165,27 +181,21 @@ export default function LeadsAutoconsumoEmpresasPage() {
       </ul>
 
       <h2 className={h2}>Cómo llenamos tu agenda de estudios para empresas</h2>
-      <ol className="list-decimal pl-6 space-y-3 mb-4">
-        <li className={li}>
-          <strong>Campañas personalizadas</strong> con tu marca, dirigidas a
-          empresas de tu zona.
-        </li>
-        <li className={li}>
-          <strong>Filtrado:</strong> solo pasan empresas con interés real en
-          invertir en autoconsumo.
-        </li>
-        <li className={li}>
-          <strong>Contacto inmediato:</strong> nuestro{" "}
-          <Link href="/sistema-ia-contacto-leads" className={a}>
-            sistema de IA
-          </Link>{" "}
-          contacta a cada lead al momento para que no se enfríe.
-        </li>
-        <li className={li}>
-          <strong>Agenda llena:</strong> tus técnicos reciben estudios y
-          visitas con empresas que quieren instalar.
-        </li>
-      </ol>
+      <ProcessFlow
+        steps={[
+          { title: "Campañas personalizadas", text: "Con tu marca, dirigidas a empresas de tu zona." },
+          { title: "Filtrado", text: "Solo pasan empresas con interés real en invertir en autoconsumo." },
+          {
+            title: "Contacto inmediato",
+            text: (
+              <>
+                Nuestro <Link href="/sistema-ia-contacto-leads">sistema de IA</Link> contacta a cada lead al momento para que no se enfríe.
+              </>
+            ),
+          },
+          { title: "Agenda llena", text: "Tus técnicos reciben estudios y visitas con empresas que quieren instalar." },
+        ]}
+      />
       <p className={p}>
         ¿Ofreces la instalación sin inversión inicial? Mira nuestros{" "}
         <Link href="/leads-renting-fotovoltaico" className={a}>
