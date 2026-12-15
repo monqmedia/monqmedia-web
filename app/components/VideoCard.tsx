@@ -14,6 +14,8 @@ interface VideoCardProps {
   videoId: string;
   /** Vídeo propio (MP4). Si existe, se usa el reproductor de la web en lugar de YouTube. */
   videoSrc?: string;
+  /** Botón de play a la derecha, para que no tape el titular en tarjetas anchas de una columna. */
+  playRight?: boolean;
 }
 
 export default function VideoCard({
@@ -25,6 +27,7 @@ export default function VideoCard({
   cover,
   videoId,
   videoSrc,
+  playRight = false,
 }: VideoCardProps) {
   const [playing, setPlaying] = useState(false);
 
@@ -63,7 +66,7 @@ export default function VideoCard({
               <span className="mt-3 w-[34px] h-[3px] rounded-sm bg-[#EB0A5C]" />
             </span>
             {/* Play button — centered */}
-            <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 grid place-items-center w-[40px] h-[40px] rounded-full bg-[#EB0A5C] shadow-[0_12px_32px_-6px_rgba(235,10,92,.85)]">
+            <span className={`absolute top-1/2 ${playRight ? "left-[78%]" : "left-1/2"} -translate-x-1/2 -translate-y-1/2 grid place-items-center w-[40px] h-[40px] rounded-full bg-[#EB0A5C] shadow-[0_12px_32px_-6px_rgba(235,10,92,.85)]`}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
                 <path d="M8 5 L19 12 L8 19 Z" />
               </svg>

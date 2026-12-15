@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import RelatedPosts from "@/app/blog/RelatedPosts";
 import InlineCta from "@/app/components/InlineCta";
+import ProcessFlow from "@/app/components/landing/ProcessFlow";
+import ChatDemo from "@/app/components/landing/ChatDemo";
 import ContentPage, {
 
   SITE,
@@ -103,6 +105,7 @@ export default function LeadsAerotermiaPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres más visitas de aerotermia cada mes?"
     >
       <h2 className={h2}>El reto de vender aerotermia</h2>
@@ -139,32 +142,36 @@ export default function LeadsAerotermiaPage() {
         ]}
       />
 
+      <ChatDemo
+        caption="Cada cliente que pide información recibe un mensaje al momento. La IA confirma el tipo de vivienda y el sistema actual, y deja la visita técnica en la agenda de tu equipo."
+        messages={[
+          { from: "ia", text: "¡Hola, Laura! Gracias por tu interés en la aerotermia. ¿Ahora calientas la casa con gas o con gasóleo?" },
+          { from: "cliente", text: "Con gasóleo, y la caldera ya tiene muchos años" },
+          { from: "ia", text: "Entendido. ¿Es una vivienda unifamiliar en propiedad?" },
+          { from: "cliente", text: "Sí, una casa de dos plantas" },
+          { from: "ia", text: "Perfecto. ¿Te va bien que un técnico pase el jueves a las 17:00 para valorar la instalación?" },
+          { from: "cliente", text: "Sí, el jueves me va bien" },
+          { from: "ia", text: "¡Hecho! Visita confirmada para el jueves a las 17:00 ✅" },
+        ]}
+      />
+
       <h2 className={h2}>Cómo conseguir clientes de aerotermia</h2>
-      <ol className="list-decimal pl-6 space-y-3 mb-4">
-        <li className={li}>
-          <strong>Anuncios en tu zona</strong> dirigidos a viviendas
-          unifamiliares y negocios con calefacción de gas o gasóleo.
-        </li>
-        <li className={li}>
-          <strong>Mensaje de ahorro y confort:</strong> calefacción,
-          refrigeración y agua caliente con un solo equipo.
-        </li>
-        <li className={li}>
-          <strong>Formulario que cualifica</strong> con las preguntas de la
-          tabla anterior, para que el técnico visite proyectos reales.
-        </li>
-        <li className={li}>
-          <strong>Contacto en minutos</strong> y visita técnica agendada antes
-          de que el cliente pida otro presupuesto.
-        </li>
-        <li className={li}>
-          <strong>Seguimiento del presupuesto</strong> hasta la firma. Ver{" "}
-          <Link href="/blog/como-vender-aerotermia" className={a}>
-            cómo vender aerotermia
-          </Link>
-          .
-        </li>
-      </ol>
+      <ProcessFlow
+        steps={[
+          { title: "Anuncios en tu zona", text: "Dirigidos a viviendas unifamiliares y negocios con calefacción de gas o gasóleo." },
+          { title: "Mensaje de ahorro y confort", text: "Calefacción, refrigeración y agua caliente con un solo equipo." },
+          { title: "Formulario que cualifica", text: "Con las preguntas de la tabla anterior, para que el técnico visite proyectos reales." },
+          { title: "Contacto en minutos", text: "Y visita técnica agendada antes de que el cliente pida otro presupuesto." },
+          {
+            title: "Seguimiento del presupuesto",
+            text: (
+              <>
+                Hasta la firma. Ver <Link href="/blog/como-vender-aerotermia">cómo vender aerotermia</Link>.
+              </>
+            ),
+          },
+        ]}
+      />
 
       <h2 className={h2}>Aerotermia para viviendas y para empresas</h2>
       <Table

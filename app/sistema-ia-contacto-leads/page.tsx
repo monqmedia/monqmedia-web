@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ChatDemo from "@/app/components/landing/ChatDemo";
 import ContentPage, {
   SITE,
   Table,
@@ -79,8 +80,8 @@ export default function SistemaIaContactoLeadsPage() {
       crumb="IA de contacto de leads"
       eyebrow="Inteligencia artificial"
       title={TITLE}
-      updated="2026-10-17"
-      updatedLabel="17 de octubre de 2026"
+      updated="2026-12-15"
+      updatedLabel="15 de diciembre de 2026"
       summary={
         <>
           un lead que nadie contacta a tiempo se enfría. Monq Media implementa
@@ -91,6 +92,7 @@ export default function SistemaIaContactoLeadsPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres que ningún lead se te vuelva a enfriar?"
     >
       <h2 className={h2}>El problema: leads que se pierden antes de llamar</h2>
@@ -122,6 +124,19 @@ export default function SistemaIaContactoLeadsPage() {
         contactos fríos, recibe clientes interesados y visitas técnicas listas
         para agendar.
       </p>
+
+      <ChatDemo
+        caption="Así contacta la IA a un lead que entra un sábado por la noche: responde al momento, confirma que encaja y deja la visita en la agenda de tu equipo, sin que tu comercial tenga que hacer nada."
+        messages={[
+          { from: "ia", text: "¡Hola, Ana! Gracias por pedir información sobre placas solares. ¿Es para tu vivienda o para un negocio?" },
+          { from: "cliente", text: "Para mi casa. ¿Me escribís un sábado a estas horas? 😅" },
+          { from: "ia", text: "¡Claro! Así no tienes que esperar. ¿Es una casa unifamiliar en propiedad?" },
+          { from: "cliente", text: "Sí, adosado con tejado propio" },
+          { from: "ia", text: "Perfecto. ¿Te va bien que un técnico pase el lunes a las 18:00 para ver el tejado?" },
+          { from: "cliente", text: "Sí, el lunes me va genial" },
+          { from: "ia", text: "¡Hecho! Visita confirmada para el lunes a las 18:00 ✅" },
+        ]}
+      />
 
       <h2 className={h2}>Antes y después</h2>
       <Table

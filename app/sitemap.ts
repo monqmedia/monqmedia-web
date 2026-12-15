@@ -23,13 +23,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-placas-solares`,
-      lastModified: new Date("2026-11-24"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/sistema-ia-contacto-leads`,
-      lastModified: new Date("2026-10-17"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-autoconsumo-empresas`,
-      lastModified: new Date("2026-11-26"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -89,7 +89,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-ahorro-factura-luz`,
-      lastModified: new Date("2026-12-01"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.7,
     },

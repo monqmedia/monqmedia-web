@@ -2,6 +2,9 @@ import Link from "next/link";
 import Header from "@/app/components/Header";
 import Footer from "@/app/components/Footer";
 import Testimonials from "@/app/components/Testimonials";
+import LogoStrip from "@/app/components/landing/LogoStrip";
+import KeyStats from "@/app/components/landing/KeyStats";
+import VideoTestimonials from "@/app/components/landing/VideoTestimonials";
 import ProofCta from "@/app/components/ProofCta";
 
 export const SITE = "https://www.monqmedia.com";
@@ -123,6 +126,7 @@ export default function ContentPage({
   summary,
   faqs,
   ctaTitle,
+  landing = false,
   children,
 }: {
   jsonLd: object[];
@@ -135,6 +139,8 @@ export default function ContentPage({
   summary: React.ReactNode;
   faqs: Faq[];
   ctaTitle: string;
+  /** Páginas de servicio: logos, cifras y testimonios en vídeo. */
+  landing?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -187,7 +193,16 @@ export default function ContentPage({
             </p>
           </div>
 
+          {landing && (
+            <>
+              <LogoStrip />
+              <KeyStats />
+            </>
+          )}
+
           {children}
+
+          {landing && <VideoTestimonials />}
 
           <ProofCta />
 
@@ -201,7 +216,7 @@ export default function ContentPage({
             ))}
           </div>
 
-          <Testimonials />
+          {!landing && <Testimonials />}
 
           <div className="rounded-[24px] bg-[#0f1015] text-white px-6 py-8 sm:px-10 sm:py-10">
             <p className="text-[22px] sm:text-[26px] font-extrabold mb-3">
