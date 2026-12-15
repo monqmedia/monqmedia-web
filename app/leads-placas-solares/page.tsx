@@ -10,6 +10,7 @@ import KeyStats from "@/app/components/landing/KeyStats";
 import ProcessFlow from "@/app/components/landing/ProcessFlow";
 import ChatDemo from "@/app/components/landing/ChatDemo";
 import VideoTestimonials from "@/app/components/landing/VideoTestimonials";
+import RealProof from "@/app/components/landing/RealProof";
 
 const URL = "https://www.monqmedia.com/leads-placas-solares";
 const TITLE = "Leads de placas solares exclusivos para instaladores";
@@ -525,6 +526,8 @@ export default function LeadsPlacasSolaresPage() {
             </Link>
             .
           </p>
+
+          <RealProof />
 
           <VideoTestimonials />
 

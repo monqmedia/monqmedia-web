@@ -120,6 +120,7 @@ export default function CasosDeExitoPage() {
         </>
       }
       faqs={faqs}
+      landing
       ctaTitle="¿Quieres ser el próximo caso de éxito?"
     >
       <h2 className={h2}>Resultados de un vistazo</h2>
