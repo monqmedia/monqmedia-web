@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import InlineCta from "@/app/components/InlineCta";
 import ContentPage, {
+
   SITE,
   Table,
   a,
@@ -86,8 +88,8 @@ export default function LeadsRentingFotovoltaicoPage() {
       crumb="Leads de renting fotovoltaico"
       eyebrow="Renting fotovoltaico"
       title={TITLE}
-      updated="2026-12-06"
-      updatedLabel="6 de diciembre de 2026"
+      updated="2026-12-15"
+      updatedLabel="15 de diciembre de 2026"
       summary={
         <>
           Monq Media capta{" "}
@@ -187,6 +189,8 @@ export default function LeadsRentingFotovoltaicoPage() {
         </Link>
         .
       </p>
+
+      <InlineCta question="¿Cuántas empresas de tu zona pueden contratar renting fotovoltaico?" />
 
       <h2 className={h2}>Renting, compra o PPA: una sola captación</h2>
       <p className={p}>

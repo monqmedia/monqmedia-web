@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-renting-fotovoltaico`,
-      lastModified: new Date("2026-12-06"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -95,7 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/leads-aerotermia`,
-      lastModified: new Date("2026-11-25"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.6,
     },
