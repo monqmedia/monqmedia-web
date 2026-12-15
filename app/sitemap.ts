@@ -53,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/agencia-marketing-placas-solares`,
-      lastModified: new Date("2026-11-27"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -77,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/publicidad-placas-solares`,
-      lastModified: new Date("2026-12-04"),
+      lastModified: new Date("2026-12-15"),
       changeFrequency: "monthly",
       priority: 0.8,
     },

@@ -14,9 +14,9 @@ import ContentPage, {
 import RelatedPosts from "@/app/blog/RelatedPosts";
 
 const URL = `${SITE}/agencia-marketing-placas-solares`;
-const TITLE = "Agencia de marketing para placas solares y renovables";
+const TITLE = "Agencia de marketing digital para empresas de energía solar";
 const DESCRIPTION =
-  "Marketing digital para empresas de energía solar y renovables: captación de clientes, publicidad e IA para llenar la agenda de visitas técnicas de tu instaladora. Garantía por contrato.";
+  "Agencia de marketing digital para empresas de energía solar y renovables: captación de clientes, publicidad e IA para llenar la agenda de visitas técnicas de tu instaladora. Garantía por contrato.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -90,8 +90,8 @@ export default function AgenciaMarketingPlacasSolaresPage() {
       crumb="Agencia de marketing para placas solares"
       eyebrow="Agencia especializada"
       title={TITLE}
-      updated="2026-11-27"
-      updatedLabel="27 de noviembre de 2026"
+      updated="2026-12-15"
+      updatedLabel="15 de diciembre de 2026"
       summary={
         <>
           Monq Media es una agencia de marketing especializada en{" "}
