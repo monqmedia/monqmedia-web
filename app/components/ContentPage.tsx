@@ -5,6 +5,7 @@ import Testimonials from "@/app/components/Testimonials";
 import LogoStrip from "@/app/components/landing/LogoStrip";
 import KeyStats from "@/app/components/landing/KeyStats";
 import VideoTestimonials from "@/app/components/landing/VideoTestimonials";
+import RealProof from "@/app/components/landing/RealProof";
 import ProofCta from "@/app/components/ProofCta";
 
 export const SITE = "https://www.monqmedia.com";
@@ -201,6 +202,8 @@ export default function ContentPage({
           )}
 
           {children}
+
+          {landing && <RealProof />}
 
           {landing && <VideoTestimonials />}
 
