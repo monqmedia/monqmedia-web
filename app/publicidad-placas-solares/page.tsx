@@ -14,9 +14,9 @@ import ContentPage, {
 import RelatedPosts from "@/app/blog/RelatedPosts";
 
 const URL = `${SITE}/publicidad-placas-solares`;
-const TITLE = "Publicidad para placas solares que trae clientes";
+const TITLE = "Publicidad para paneles y placas solares que trae clientes";
 const DESCRIPTION =
-  "Anuncios en Google, Facebook e Instagram para empresas de placas solares: campañas con tu marca que llenan la agenda de visitas técnicas. Garantía de resultados por contrato.";
+  "Publicidad para paneles solares en Google, Facebook e Instagram: campañas con tu marca que llenan la agenda de visitas técnicas. Garantía de resultados por contrato.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -90,8 +90,8 @@ export default function PublicidadPlacasSolaresPage() {
       crumb="Publicidad para placas solares"
       eyebrow="Publicidad y anuncios"
       title={TITLE}
-      updated="2026-12-04"
-      updatedLabel="4 de diciembre de 2026"
+      updated="2026-12-15"
+      updatedLabel="15 de diciembre de 2026"
       summary={
         <>
           la publicidad para empresas de placas solares funciona cuando{" "}

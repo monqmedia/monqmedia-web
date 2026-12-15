@@ -91,7 +91,11 @@ export default function Article() {
         necesita confiar en quien va a instalar. Un marketing pensado para
         conseguir clics baratos trae contactos que no llegan a visita. El
         sector fotovoltaico necesita un enfoque que acompañe al cliente hasta
-        la instalación.
+        la instalación. Es lo que hacemos como{" "}
+        <Link href="/agencia-marketing-placas-solares" className={a}>
+          agencia de marketing digital para empresas de energía solar
+        </Link>
+        .
       </p>
 
       <h2 className={h2}>Plan de marketing para una empresa fotovoltaica en 5 pasos</h2>
