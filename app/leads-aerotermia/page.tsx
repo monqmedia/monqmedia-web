@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import RelatedPosts from "@/app/blog/RelatedPosts";
+import InlineCta from "@/app/components/InlineCta";
 import ContentPage, {
+
   SITE,
   Table,
   a,
@@ -90,8 +92,8 @@ export default function LeadsAerotermiaPage() {
       crumb="Leads de aerotermia"
       eyebrow="Aerotermia"
       title={TITLE}
-      updated="2026-11-25"
-      updatedLabel="25 de noviembre de 2026"
+      updated="2026-12-15"
+      updatedLabel="15 de diciembre de 2026"
       summary={
         <>
           Monq Media capta clientes interesados en aerotermia y{" "}
@@ -122,6 +124,8 @@ export default function LeadsAerotermiaPage() {
           ["Agenda llena", "Visitas técnicas con clientes que quieren instalar"],
         ]}
       />
+
+      <InlineCta question="¿Cuántas visitas técnicas de aerotermia puedes tener al mes en tu zona?" />
 
       <h2 className={h2}>Cómo cualificamos cada lead de aerotermia</h2>
       <Table
