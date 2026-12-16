@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import ContentPage, {
   Table,
   a,
@@ -40,6 +41,14 @@ const faqs: Faq[] = [
     q: "¿Qué métricas debería mostrar?",
     a: "Leads recibidos, tiempo hasta el primer contacto, visitas técnicas agendadas, presupuestos enviados, instalaciones cerradas y coste por instalación por cada fuente.",
   },
+  {
+    q: "¿Qué es un CRM para energía solar?",
+    a: "Es el programa donde una empresa de placas solares, autoconsumo o aerotermia registra cada cliente potencial y su estado: lead nuevo, contactado, visita técnica, presupuesto, firmado o caído. Sirve para no perder ninguna oportunidad y saber qué campañas traen instalaciones.",
+  },
+  {
+    q: "¿Qué tipo de CRM usan las instaladoras solares?",
+    a: "Hay tres opciones: un CRM genérico adaptado con etapas propias, un CRM específico del sector o uno hecho a medida. Cualquiera sirve si recibe los leads solo, tiene agenda de visitas y el equipo lo usa a diario.",
+  },
 ];
 
 const jsonLd = [
@@ -77,6 +86,38 @@ export default function Article() {
       faqs={faqs}
       ctaTitle="¿Quieres un sistema que llene tu agenda de visitas?"
     >
+      <h2 className={h2}>Qué es un CRM para energía solar</h2>
+      <p className={p}>
+        Un <strong>CRM para energía solar</strong> es la herramienta donde una
+        instaladora de placas solares registra cada cliente potencial y en qué
+        punto está: lead nuevo, contactado, visita técnica, presupuesto,
+        firmado o caído. Su trabajo es que ninguna solicitud se quede sin
+        respuesta y que sepas qué campaña trae instalaciones, no solo
+        contactos.
+      </p>
+
+      <div
+        aria-label="Etapas de un lead en el CRM de una instaladora"
+        className="my-8 rounded-[24px] bg-[#0f1015] px-5 py-6 sm:px-7"
+      >
+        <p className="text-[12px] font-bold tracking-[0.16em] uppercase text-[#ff8fbb] mb-4">
+          El recorrido de un lead en el CRM
+        </p>
+        <ol className="flex flex-wrap items-center gap-2 text-[14px] font-semibold">
+          {["Lead nuevo", "Contactado", "Visita técnica", "Presupuesto", "Firmado"].map((e, i) => (
+            <li key={e} className="flex items-center gap-2">
+              <span className={`rounded-full px-3 py-1.5 ${i === 4 ? "bg-[#EB0A5C] text-white" : "bg-[#24262f] text-white"}`}>{e}</span>
+              {i < 4 && <span aria-hidden className="text-[#ff8fbb]">→</span>}
+            </li>
+          ))}
+        </ol>
+        <p className="text-[14px] text-[#c9ccd3] mt-4">
+          Cada etapa tiene un siguiente paso con fecha. Los que no avanzan pasan
+          a <strong className="text-white">caídos</strong> con el motivo, para
+          aprender de ellos.
+        </p>
+      </div>
+
       <h2 className={h2}>Funciones imprescindibles</h2>
       <Table
         head={["Función", "Para qué sirve en una empresa fotovoltaica"]}
@@ -102,6 +143,64 @@ export default function Article() {
           ["Sencillez", "Que el equipo lo use de verdad desde el primer día"],
         ]}
       />
+
+      <h2 className={h2}>Qué apuntar según el servicio</h2>
+      <Table
+        head={["Servicio", "Datos clave del lead en el CRM"]}
+        rows={[
+          ["Placas solares para viviendas", "Tipo de vivienda, tejado propio, factura mensual"],
+          ["Autoconsumo para empresas", "Actividad, consumo, cubierta y quién decide"],
+          ["Renting fotovoltaico", "Nave propia o alquilada, factura y plazo"],
+          ["Aerotermia", "Sistema actual de calefacción y superficie"],
+          ["Ahorro en la factura de luz", "Factura adjunta, potencia y tarifa actual"],
+        ]}
+      />
+      <p className={p}>
+        Cómo captamos cada tipo de cliente:{" "}
+        <Link href="/leads-placas-solares" className={a}>placas solares</Link>,{" "}
+        <Link href="/leads-autoconsumo-empresas" className={a}>autoconsumo para empresas</Link>,{" "}
+        <Link href="/leads-renting-fotovoltaico" className={a}>renting fotovoltaico</Link>,{" "}
+        <Link href="/leads-aerotermia" className={a}>aerotermia</Link> y{" "}
+        <Link href="/leads-ahorro-factura-luz" className={a}>ahorro en la factura de luz</Link>.
+      </p>
+
+      <h2 className={h2}>Así se ve en la práctica</h2>
+      <p className={p}>
+        Dos capturas reales de instaladoras que trabajan con nosotros (con los
+        datos personales ocultos): el panel de cifras de una de ellas y la
+        lista de visitas agendadas, cada una con su estado y la confirmación
+        enviada al cliente.
+      </p>
+      <div className="grid grid-cols-1 sm:grid-cols-[1.6fr_1fr] gap-4 my-6">
+        <figure>
+          <Image
+            src="/pruebas/crm-cifras-instaladora.webp"
+            alt="Panel de CRM de una instaladora cliente con 30 instalaciones cerradas y 314.647 euros facturados"
+            width={930}
+            height={708}
+            sizes="(max-width: 640px) 100vw, 420px"
+            className="w-full h-auto rounded-2xl border border-[#ececf0]"
+          />
+          <figcaption className="text-[14px] text-[#5b5f6b] mt-2">
+            30 instalaciones cerradas y 314.647 € facturados, según su CRM.
+          </figcaption>
+        </figure>
+        <figure>
+          <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-[#ececf0]">
+            <Image
+              src="/pruebas/crm-visitas-agendadas.webp"
+              alt="Lista de visitas agendadas en un CRM con estado pendiente o confirmada"
+              width={616}
+              height={1432}
+              sizes="(max-width: 640px) 100vw, 260px"
+              className="absolute inset-0 w-full h-full object-cover object-top"
+            />
+          </div>
+          <figcaption className="text-[14px] text-[#5b5f6b] mt-2">
+            Visitas agendadas con estado y confirmación.
+          </figcaption>
+        </figure>
+      </div>
 
       <h2 className={h2}>Errores habituales al usar un CRM</h2>
       <ul className="list-disc pl-6 space-y-3 mb-4">
