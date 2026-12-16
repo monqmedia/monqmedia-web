@@ -66,7 +66,7 @@ Notas de datos (23/10/2026):
 | ayudas-placas-solares-como-argumento-de-venta | vender con ayudas/subvenciones placas solares |
 | presupuesto-de-placas-solares-que-convierte | presupuesto placas solares (cómo hacerlo) |
 | resenas-google-instaladora-placas-solares | reseñas Google instaladora |
-| crm-para-instaladores-de-placas-solares | CRM instaladores placas solares |
+| crm-para-instaladores-de-placas-solares | CRM para energía solar (48 impr pos 15 a 15/12), crm energía solar, CRM instaladores placas solares |
 | vender-placas-solares-en-invierno | vender placas solares en invierno |
 | vender-aerotermia-y-cargadores-a-clientes-de-placas-solares | venta cruzada aerotermia/cargadores |
 | reactivar-leads-antiguos-placas-solares | reactivar leads placas solares / base de datos de leads |
