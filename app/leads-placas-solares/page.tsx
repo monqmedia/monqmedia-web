@@ -16,7 +16,7 @@ const URL = "https://www.monqmedia.com/leads-placas-solares";
 const TITLE = "Leads de placas solares exclusivos para instaladores";
 const DESCRIPTION =
   "Leads de placas solares y energía solar exclusivos (no compartidos) para instaladores y empresas fotovoltaicas de toda España. Visitas técnicas agendadas, contacto inmediato con IA y garantía por contrato.";
-const UPDATED = "2026-12-15";
+const UPDATED = "2026-12-17";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -34,6 +34,10 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
+  {
+    q: "¿Qué son los leads para energía solar?",
+    a: "Son solicitudes de información o presupuesto de personas y empresas interesadas en instalar placas solares, autoconsumo, baterías o aerotermia. Para una instaladora valen cuando son cualificados (el cliente puede y quiere instalar) y exclusivos (no se reparten con otras empresas).",
+  },
   {
     q: "¿Cuánto cuesta un lead de placas solares?",
     a: "Depende de la zona, el tipo de cliente (vivienda o empresa) y la competencia. Más que el precio por lead, importa el coste por instalación: un lead barato y compartido suele salir más caro que uno exclusivo y cualificado. En el asesoramiento gratuito te damos una estimación para tu zona.",
@@ -144,7 +148,7 @@ export default function LeadsPlacasSolaresPage() {
           </h1>
           <p className="text-[14px] text-[#9aa0aa] mb-10 pb-8 border-b border-[#f0f0f2]">
             Actualizado el{" "}
-            <time dateTime={UPDATED}>15 de diciembre de 2026</time> · Monq Media
+            <time dateTime={UPDATED}>17 de diciembre de 2026</time> · Monq Media
           </p>
 
           <div className="rounded-2xl bg-[#fdf2f6] border border-[#f4d4e1] px-6 py-5 mb-8">
@@ -178,7 +182,8 @@ export default function LeadsPlacasSolaresPage() {
           <p className={p}>
             Un lead de placas solares es una persona o empresa que ha pedido
             información o presupuesto para instalar paneles solares y ha
-            dejado sus datos de contacto. Un{" "}
+            dejado sus datos de contacto. También se les llama{" "}
+            <strong>leads para energía solar</strong> o leads fotovoltaicos. Un{" "}
             <strong>lead cualificado</strong> además cumple los requisitos para
             comprar (vivienda o negocio adecuado, tejado viable, consumo e
             intención de instalar pronto), y un{" "}
