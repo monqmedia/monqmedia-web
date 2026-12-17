@@ -28,7 +28,7 @@ Notas de datos (23/10/2026):
 | --- | --- | --- |
 | / | monq media (marca) | leads exclusivos para instaladores de paneles solares |
 | /agencia-marketing-placas-solares | agencia de marketing para instaladores de placas solares | marketing digital para empresas de energía solar, agencia marketing energía renovable, marketing fotovoltaico, agencia para empresas fotovoltaicas |
-| /leads-placas-solares | leads placas solares | leads fotovoltaica, comprar leads placas solares, leads para energía solar, precio lead placas solares, clientes para instaladores solares |
+| /leads-placas-solares | leads placas solares | leads fotovoltaica, comprar leads placas solares, leads para energía solar (70 impr pos 31 a 15/12: definición + FAQ el 17/12), precio lead placas solares, clientes para instaladores solares |
 | /glosario-captacion-placas-solares | glosario captación placas solares | qué es un lead cualificado, speed to lead, coste por instalación, no-show |
 | /casos-de-exito/vira-energy | caso de éxito instaladora placas solares (Vira Energy) | resultados marketing autoconsumo |
 | /calculadora-leads-placas-solares | calculadora leads placas solares | cuántos leads necesito, coste por instalación, tasa de cierre placas solares |
