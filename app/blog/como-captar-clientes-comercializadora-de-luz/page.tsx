@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ChatDemo from "@/app/components/landing/ChatDemo";
 import ContentPage, {
   Table,
   a,
@@ -39,6 +40,14 @@ const faqs: Faq[] = [
   {
     q: "¿Se puede vender autoconsumo a los clientes de tarifa?",
     a: "Sí. Quien optimiza su tarifa suele interesarse después por placas solares, baterías o aerotermia. El estudio de la factura es una buena puerta de entrada a esas ventas.",
+  },
+  {
+    q: "¿Cuánto tiempo hay para contactar a un lead de luz?",
+    a: "Lo antes posible, idealmente en minutos. Quien pide un estudio de su factura suele comparar varias ofertas a la vez, y la primera comercializadora que le responde con una propuesta clara tiene ventaja.",
+  },
+  {
+    q: "¿Sirve esto también para comparadores y asesorías energéticas?",
+    a: "Sí. El proceso es el mismo: campaña con tu marca, formulario que pide la factura, contacto inmediato y llamada con el asesor. Cambia la propuesta final: tarifa propia, comparativa entre compañías o asesoría continua.",
   },
 ];
 
@@ -137,6 +146,19 @@ export default function Article() {
         </Link>
         .
       </p>
+
+      <ChatDemo
+        caption="Así responde la IA a quien pide un estudio de su factura: confirma si es hogar o negocio, consigue la factura por WhatsApp y agenda la llamada con tu asesor."
+        messages={[
+          { from: "ia", text: "¡Hola, Pedro! Gracias por pedir el estudio de tu factura de luz. ¿Es para tu casa o para tu negocio?" },
+          { from: "cliente", text: "Para mi bar, este invierno pagamos muchísimo" },
+          { from: "ia", text: "Te ayudamos a revisarlo. ¿Me envías una foto de la última factura?" },
+          { from: "cliente", text: "Ahí la tienes 📄" },
+          { from: "ia", text: "Recibida. ¿Te llama nuestro asesor mañana a las 11:00 para explicarte cuánto puedes ahorrar?" },
+          { from: "cliente", text: "Mejor a las 12:00" },
+          { from: "ia", text: "¡Hecho! Llamada confirmada para mañana a las 12:00 ✅" },
+        ]}
+      />
 
       <h2 className={h2}>Cómo medir: del lead al contrato</h2>
       <Table
