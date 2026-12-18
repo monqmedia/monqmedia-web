@@ -41,6 +41,8 @@ export const posts: Post[] = [
     title: "Cómo captar clientes para una comercializadora de luz o asesoría energética",
     description:
       "Cómo conseguir particulares y empresas que quieren bajar su factura de luz: canales, formularios que piden la factura, contacto inmediato y cómo medir el coste por contrato.",
+    updated: "2026-12-18",
+    updatedLabel: "18 de diciembre de 2026",
     date: "2026-11-22",
     dateLabel: "22 de noviembre de 2026",
   },
