@@ -27,7 +27,7 @@ Notas de datos (23/10/2026):
 | URL | Consulta principal | Variantes |
 | --- | --- | --- |
 | / | monq media (marca) | leads exclusivos para instaladores de paneles solares |
-| /agencia-marketing-placas-solares | agencia de marketing para instaladores de placas solares | marketing digital para empresas de energía solar, agencia marketing energía renovable, marketing fotovoltaico, agencia para empresas fotovoltaicas |
+| /agencia-marketing-placas-solares | agencia de marketing para instaladores de placas solares | marketing digital para empresas de energía solar, agencia marketing energía renovable, agencia para empresas fotovoltaicas |
 | /leads-placas-solares | leads placas solares | leads fotovoltaica, comprar leads placas solares, leads para energía solar (70 impr pos 31 a 15/12: definición + FAQ el 17/12), precio lead placas solares, clientes para instaladores solares |
 | /glosario-captacion-placas-solares | glosario captación placas solares | qué es un lead cualificado, speed to lead, coste por instalación, no-show |
 | /casos-de-exito/vira-energy | caso de éxito instaladora placas solares (Vira Energy) | resultados marketing autoconsumo |
@@ -59,7 +59,7 @@ Notas de datos (23/10/2026):
 | seguimiento-de-presupuestos-de-placas-solares | seguimiento presupuestos placas solares |
 | marketing-local-para-instaladoras-solares | marketing local instaladores placas solares |
 | coste-de-captar-un-cliente-de-autoconsumo | coste de captar un cliente (CAC) autoconsumo |
-| marketing-para-empresas-fotovoltaicas | marketing para empresas fotovoltaicas |
+| marketing-para-empresas-fotovoltaicas | marketing para empresas fotovoltaicas, marketing fotovoltaico (16 impr pos 25,8), marketing solar (13 impr pos 14,6) — título 22/12 |
 | objeciones-cliente-placas-solares | objeciones cliente placas solares |
 | como-vender-autoconsumo-a-empresas | vender autoconsumo a empresas |
 | por-que-fallan-las-campanas-de-una-instaladora-solar | campañas Facebook/Google instaladora solar no funcionan |
