@@ -74,7 +74,8 @@ export default function Article() {
       updatedLabel={post.updatedLabel ?? post.dateLabel}
       summary={
         <>
-          el marketing para empresas fotovoltaicas funciona cuando se mide en{" "}
+          el marketing fotovoltaico (o marketing solar) funciona cuando se
+          mide en{" "}
           <strong>visitas técnicas e instalaciones, no en clics</strong>. La
           combinación que mejor rinde es: campañas con tu marca y tu zona,
           clientes potenciales filtrados, contacto inmediato y seguimiento de
