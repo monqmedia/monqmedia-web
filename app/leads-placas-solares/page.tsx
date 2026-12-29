@@ -131,7 +131,7 @@ export default function LeadsPlacasSolaresPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Header />
+      <Header contactHref="/estudio" />
       <main className="bg-white min-h-screen">
         <article className="max-w-[760px] mx-auto px-4 sm:px-8 py-12 sm:py-16 lg:py-20">
           <nav className="text-[13px] text-[#9aa0aa] mb-6" aria-label="Migas de pan">
