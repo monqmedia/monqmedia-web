@@ -5,7 +5,9 @@ import Link from "next/link";
 import { useFromIa } from "@/app/components/useFromIa";
 import { crossSiteClick } from "@/app/components/crossSite";
 
-export default function Header() {
+// contactHref: en la home el botón baja a #contacto; en las páginas SEO va
+// directo a /estudio (reserva del estudio gratuito) para no dar un paso de más.
+export default function Header({ contactHref = "/#contacto" }: { contactHref?: string }) {
   const fromIa = useFromIa();
 
   return (
@@ -39,7 +41,7 @@ export default function Header() {
             </a>
           )}
           <a
-            href="/#contacto"
+            href={contactHref}
             className={`${fromIa ? "hidden sm:inline-flex" : "inline-flex"} items-center gap-2 px-[22px] py-[11px] rounded-full bg-[#EB0A5C] text-white text-[14.5px] font-bold hover:bg-[#c40a4d] transition-colors`}
           >
             Contáctanos
